@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm Wheat/Cream Theme */
+    --background: 40 33% 98%; /* #FDFBF7 Creamy White */
+    --foreground: 20 14% 15%; /* #2D2420 Dark Brown/Black */
+
+    --card: 40 33% 98%;
+    --card-foreground: 20 14% 15%;
+
+    --popover: 40 33% 98%;
+    --popover-foreground: 20 14% 15%;
+
+    --primary: 43 96% 56%; /* #F5C518 Golden Wheat (Adjusted) to #E6B74F approx */
+    /* Let's refine primary to HSL ~ 42deg 74% 60% approx */
+    /* 42 74% 61% = #EBB951 */
+    --primary: 42 74% 61%;
+    --primary-foreground: 20 14% 15%;
+
+    --secondary: 85 29% 38%; /* #556B2F Olive Green */
+    --secondary-foreground: 60 40% 95%;
+
+    --muted: 40 20% 90%;
+    --muted-foreground: 25 10% 45%;
+
+    --accent: 40 30% 92%;
+    --accent-foreground: 20 14% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 60 9.1% 97.8%;
+
+    --border: 40 20% 88%;
+    --input: 40 20% 88%;
+    --ring: 42 74% 61%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
